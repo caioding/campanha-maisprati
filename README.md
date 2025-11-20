@@ -114,4 +114,4 @@ SPRING_MAIL_PASSWORD=<app-password-gmail>
 
 ## 🤝 Créditos
 
-Projeto desenvolvido por Thayroni Lima e Caio Gonzaga no contexto do programa **Mais Pra Ti** como estudo prático de uma stack moderna fullstack. Feito com ❤️ para impulsionar iniciativas solidárias.
+Projeto desenvolvido por Thayroni Lima e Caio Gonzaga como trabalho final no programa **Dev Full-Stack Jr. Mais Pra Ti** utilizando uma stack moderna fullstack. Feito com ❤️ para impulsionar iniciativas solidárias.
